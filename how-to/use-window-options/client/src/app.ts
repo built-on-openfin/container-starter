@@ -8,6 +8,7 @@ const defaultCommonOptions: OpenFin.WindowCreationOptions = {
 	alwaysOnTop: false,
 	opacity: 1,
 	contextMenuOptions: { enabled: true },
+	frame: true,
 	showTaskbarIcon: true,
 	resizable: true,
 	minimizable: true,
@@ -23,7 +24,6 @@ const defaultCommonOptions: OpenFin.WindowCreationOptions = {
 	defaultHeight: 500,
 	aspectRatio: 0,
 	backgroundColor: undefined,
-	frame: true,
 	shadow: false
 };
 
@@ -171,6 +171,7 @@ function populateForm(): void {
 	connectCheckbox(selectedLaunchOptions, "optionUsePlatform", "usePlatform");
 	connectRange(selectedCommonOptions, "optionOpacity", "opacity");
 	connectCheckbox(selectedCommonOptions, "optionShowContextMenu", "contextMenu");
+	connectCheckbox(selectedCommonOptions, "optionFrame", "frame");
 	connectCheckbox(selectedCommonOptions, "optionShowTaskbarIcon", "showTaskbarIcon");
 	connectCheckbox(selectedCommonOptions, "optionMinimizable", "minimizable");
 	connectCheckbox(selectedCommonOptions, "optionMaximizable", "maximizable");
